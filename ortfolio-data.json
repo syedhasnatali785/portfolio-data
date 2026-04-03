@@ -1,63 +1,35 @@
 {
-  "basics": {
-    "name": "Syed Hasnat Ali",
-    "label": "Flutter Developer",
-    "email": "hello@syedomlabs.com",
-    "summary": "Computer Science student and Flutter Developer focused on building functional mobile applications. Experienced in UI/UX implementation and cross-platform development using Dart and Firebase.",
-    "location": {
-      "country": "Pakistan"
-    },
-    "profiles": [
-      {
-        "network": "LinkedIn",
-        "url": "https://linkedin.com/in/syedhasnatali"
-      },
-      {
-        "network": "GitHub",
-        "url": "https://github.com/syedhasnatali"
-      }
-    ]
+  "hero": {
+    "name": "Hasnat",
+    "title": "Flutter Developer",
+    "description": "I build AI-powered portfolios"
   },
-  "experience": [
+  "about": {
+    "text": "I am a BSCS student...",
+    "skills": ["Flutter", "Dart", "AI"]
+  },
+  "projects": [
     {
-      "company": "Bvoir Technologies",
-      "position": "Flutter Developer",
-      "startDate": "2026-02-16",
-      "endDate": "Present",
-      "highlights": [
-        "Developing mobile applications using the Flutter framework",
-        "Collaborating on UI/UX designs and bug fixing",
-        "Integrating REST APIs and managing application state"
-      ]
-    }
-  ],
-  "education": [
-    {
-      "institution": "Virtual University of Pakistan",
-      "area": "Bachelor of Science in Computer Science (BSCS)",
-      "score": "3.53/4.00",
-      "status": "Ongoing"
-    }
-  ],
-  "skills": [
-    {
-      "category": "Development",
-      "keywords": ["Flutter", "Dart", "Firebase", "Git", "REST APIs"]
+      "title": "Portfolio AI",
+      "description": "AI-controlled portfolio website",
+      "image": "project1.png"
     },
     {
-      "category": "Design & QA",
-      "keywords": ["UI/UX Design", "Quality Assurance", "Figma"]
+      "title": "Shopify AI Bot",
+      "description": "WhatsApp automation project",
+      "image": "project2.png"
     }
   ],
-  "projects": [],
-  "interests": [
-    {
-      "name": "Urdu Calligraphy",
-      "keywords": ["Nastaleeq"]
-    },
-    {
-      "name": "Poetry",
-      "keywords": ["Allama Iqbal"]
-    }
-  ]
+  "contact": {
+    "email": "example@mail.com",
+    "phone": "0300XXXXXXX"
+  },
+  "footer": {
+    "text": "© 2026 Hasnat Ali. All rights reserved."
+  },
+  "theme": {
+    "primaryColor": "#1E1E1E",
+    "secondaryColor": "#FF6F61",
+    "darkMode": true
+  }
 }
