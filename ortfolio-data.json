@@ -1,35 +1,75 @@
 {
-  "hero": {
-    "name": "Hasnat",
-    "title": "Flutter Developer",
-    "description": "I build AI-powered portfolios"
+  "header": {
+    "titleontopleft": "Syed Hasnat Ali",
+    "tagline": "Crafting High-Performance Mobile & Web Solutions",
+    "websitehead_text": "Portfolio 2026"
   },
-  "about": {
-    "text": "I am a BSCS student...",
-    "skills": ["Flutter", "Dart", "AI"]
+  "basics": {
+    "name": "Syed Hasnat Ali",
+    "getintouch": "Let's build something together.",
+    "button_projects": "View My Work",
+    "footer_text": "Designed & Developed by Syed Hasnat Ali © 2026"
   },
-  "projects": [
+  "social_media": [
     {
-      "title": "Portfolio AI",
-      "description": "AI-controlled portfolio website",
-      "image": "project1.png"
+      "platform": "GitHub",
+      "url": "https://github.com/syedhasnatali",
+      "icon": "github_icon"
     },
     {
-      "title": "Shopify AI Bot",
-      "description": "WhatsApp automation project",
-      "image": "project2.png"
+      "platform": "LinkedIn",
+      "url": "https://linkedin.com/in/syedhasnatali",
+      "icon": "linkedin_icon"
     }
   ],
-  "contact": {
-    "email": "example@mail.com",
-    "phone": "0300XXXXXXX"
-  },
-  "footer": {
-    "text": "© 2026 Hasnat Ali. All rights reserved."
-  },
-  "theme": {
-    "primaryColor": "#1E1E1E",
-    "secondaryColor": "#FF6F61",
-    "darkMode": true
-  }
+  "aboutme": [
+    {
+      "heading": "Mobile Specialist",
+      "description": "Focused on creating seamless cross-platform experiences using modern frameworks.",
+      "icon": "smartphone"
+    },
+    {
+      "heading": "QA Mindset",
+      "description": "A keen eye for UI/UX inconsistencies and performance bottlenecks.",
+      "icon": "fact_check"
+    }
+  ],
+  "projects": [
+    {
+      "project_image": "assets/images/project1.png",
+      "projectheadtext": "Modern E-Commerce MVP",
+      "description": "A fully functional mobile storefront with real-time database integration.",
+      "tags": ["Flutter", "Firebase", "Stripe API"],
+      "expandable": true
+    }
+  ],
+  "skills_and_expertise": [
+    {
+      "category": "Frontend",
+      "items": [
+        { "name": "Flutter", "level": "95%" },
+        { "name": "Dart", "level": "90%" },
+        { "name": "Tailwind CSS", "level": "85%" },
+        { "name": "Responsive Design", "level": "90%" }
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        { "name": "Node.js", "level": "80%" },
+        { "name": "Express", "level": "75%" },
+        { "name": "Firebase Auth", "level": "90%" },
+        { "name": "Firestore", "level": "85%" }
+      ]
+    },
+    {
+      "category": "Tools",
+      "items": [
+        { "name": "Git", "level": "90%" },
+        { "name": "Figma", "level": "85%" },
+        { "name": "Play Console", "level": "80%" },
+        { "name": "Postman", "level": "85%" }
+      ]
+    }
+  ]
 }
